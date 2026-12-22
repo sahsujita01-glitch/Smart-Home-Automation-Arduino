@@ -87,12 +87,19 @@ Both versions use `millis()` for repeated scheduled operations. The ultrasonic m
 
 ---
 
-## Project Demonstration
+## 🎬 Project Demonstration
 
 Watch the complete demonstration of our Smart Home Automation System using Arduino UNO.
 
-**Project Demo Video:** [▶ Watch Smart Home Automation Demo](Videos/smart-home-demo.mp4)
+[![Smart Home Automation System - Project Demonstration](https://img.youtube.com/vi/fgYVlEHljbw/maxresdefault.jpg)](https://youtu.be/fgYVlEHljbw)
 
+▶️ [**Watch Full Project Demonstration on YouTube**](https://youtu.be/fgYVlEHljbw)
+
+### Project Team
+
+**Team Name:** Circuit_Breakers
+
+**Institution:** KPR Institute of Engineering and Technology (KPRIET)
 
 ## Hardware Safety Notes
 
