@@ -85,6 +85,15 @@ Both versions use `millis()` for repeated scheduled operations. The ultrasonic m
 ### Final Prototype
 ![Final Prototype](Images/final_prototype.jpeg)
 
+---
+
+## Project Demonstration
+
+Watch the complete demonstration of our Smart Home Automation System using Arduino UNO.
+
+**Project Demo Video:** [▶ Watch Smart Home Automation Demo](Videos/smart-home-demo.mp4)
+
+
 ## Hardware Safety Notes
 
 - Supply the servo from a stable 5 V source rated for its stall current. Do not rely on the Arduino UNO 5 V pin for a continuously loaded servo.
